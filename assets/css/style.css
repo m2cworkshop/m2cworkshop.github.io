@@ -89,6 +89,7 @@ h3 { margin: 0; font-size: 17px; line-height: 1.3; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 36px; margin-bottom: 36px; }
 .section-heading > p { max-width: 440px; margin: 0; color: var(--ink-soft); }
 .section-heading.compact { align-items: center; margin-bottom: 28px; }
+.list-order-note { margin: 6px 0 0; color: var(--ink-soft); font-size: 14px; }
 .text-link { color: #345f9a; font-size: 14px; font-weight: 750; white-space: nowrap; }
 .text-link span { margin-left: 4px; transition: margin .2s; }
 .text-link:hover span { margin-left: 9px; }
