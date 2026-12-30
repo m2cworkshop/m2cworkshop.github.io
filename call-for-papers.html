@@ -14,16 +14,24 @@
     <div class="nav-links" id="nav-links"><a href="index.html">Home</a><a class="active" aria-current="page" href="call-for-papers.html">Call for Papers</a><a href="schedule.html">Schedule</a><a href="speakers.html">Invited Speakers</a><a href="organizers.html">Organizers</a></div>
   </nav></header>
   <main id="main-content">
-    <section class="page-hero"><div class="hero-pattern"></div><div class="container"><h1>Call for Papers</h1><p>Contribute to M2C @ ICLR 2027.</p></div></section>
+    <section class="page-hero"><div class="hero-pattern"></div><div class="container"><h1>Call for Papers</h1><p>M2C at ICLR 2027 · San Francisco · 29 or 30 April</p></div></section>
     <section class="section"><div class="container narrow prose cfp-page">
-      <h2>Overview</h2><div class="title-rule left"></div>
-      <p>We invite <strong>novel and ongoing work on learned collaboration among foundation models</strong>, including negative results and position papers. The workshop asks how heterogeneous foundation models and agents can learn to collaborate as one adaptive collective—and when that collective can outperform its strongest member at matched compute or cost.</p>
-      <p>Work under review elsewhere and arXiv preprints are welcome. Work already accepted at an archival venue, including the ICLR 2027 main track, is not eligible. Submissions that claim gains from collaboration should compare against relevant baselines, including the strongest member and same-budget resampling of that member, at matched compute or cost with the unit clearly stated.</p>
+      <h2>When does collaboration pay off?</h2><div class="title-rule left"></div>
+      <p>Can a team of models outperform its strongest member at the same cost? We invite <strong>new and ongoing work on how foundation models and agents learn to collaborate</strong>. We welcome negative results, position papers and work involving models beyond LLMs.</p>
+      <p>When reporting gains from collaboration, compare the team with its strongest member. How well does that model do on its own if it can use the entire team’s budget for repeated attempts? Specify what you held fixed, such as tokens, cost, FLOPs or latency.</p>
 
-      <div class="notice"><strong>OpenReview submission portal</strong><p>The portal will open on 4 January 2027. The submission link will be added here when available.</p><span class="button disabled" aria-disabled="true">Portal coming soon</span></div>
+      <div class="notice" id="submit" style="scroll-margin-top:100px">
+        <strong>Submit by 1 February 2027, 23:59 Anywhere on Earth (AoE)</strong>
+        <p>Full papers up to 8 pages · Short (tiny) papers up to 3 pages<br>Both tracks are non-archival and use double-blind review.</p>
+        <p id="portal-status">We plan to open submissions on 4 January 2027 at 00:00 AoE. We’ll post the OpenReview link here.</p>
+        <a class="button" style="background-color:#315f9d" href="https://media.iclr.cc/Conferences/ICLR2027/iclr-2027-style-files.zip">Download the ICLR 2027 template (ZIP)</a>
+      </div>
+
+      <h2>Eligibility</h2>
+      <p>We welcome arXiv preprints and work under review elsewhere. Work already accepted at an archival venue, including the ICLR 2027 main track, is ineligible. M2C organizers may not submit. Authors may submit accepted workshop papers elsewhere later.</p>
 
       <h2>Topics of Interest</h2>
-      <p>Topics include, but are not limited to:</p>
+      <p>We welcome research on these questions and related topics.</p>
       <div class="cfp-topics">
         <article><span>Q1</span><div><h3>Complementary Capability</h3><p>When and why a collective beats its strongest member; measuring heterogeneity; and curating and scaling model pools.</p></div></article>
         <article><span>Q2</span><div><h3>Learned Team Formation &amp; Routing</h3><p>Learned model selection and routing, role assignment, task decomposition, and cost-aware cascades.</p></div></article>
@@ -34,36 +42,51 @@
       </div>
 
       <h2>Submission Tracks</h2>
-      <p>Both tracks use the ICLR 2027 template, share one deadline, and receive double-blind review on OpenReview.</p>
+      <p>Choose one track in the OpenReview form. Both tracks use the same deadline and ICLR 2027 format.</p>
       <div class="track-grid">
         <article class="track-card"><span>Full paper</span><strong>Up to 8 pages</strong><p>Complete studies presenting substantial empirical, theoretical, or methodological work.</p></article>
-        <article class="track-card"><span>Tiny paper</span><strong>Up to 2 pages</strong><p>Focused contributions for under-represented, under-resourced, and early-career researchers, and authors outside the ML publication circuit.</p></article>
+        <article class="track-card"><span>Short (tiny) paper</span><strong>Up to 3 pages</strong><p>A focused result, a late-breaking idea or a careful failure analysis. For example, show when an aggregator scores below its best input.</p></article>
       </div>
-      <p class="fine-print">Page limits exclude references, appendices, and the mandatory AI-disclosure section. Tiny papers are evaluated for a clear question and sound evidence rather than completeness.</p>
+      <p class="fine-print">Both limits exclude references, appendices and the mandatory AI disclosure section. Reviewers judge short papers on the clarity of the question and the strength of the evidence for the specific claim.</p>
+      <p>We especially encourage short papers from early-career researchers, those with limited resources, people from underrepresented groups and authors new to ML conferences.</p>
 
       <h2>Submission Guidelines</h2>
       <div class="info-table">
-        <div><span>Template</span><strong>ICLR 2027 paper template</strong></div>
+        <div><span>Template</span><strong><a href="https://media.iclr.cc/Conferences/ICLR2027/iclr-2027-style-files.zip">ICLR 2027 LaTeX files (ZIP)</a></strong></div>
         <div><span>Review</span><strong>Double-blind review on OpenReview</strong></div>
         <div><span>Archival status</span><strong>Non-archival</strong></div>
         <div><span>Submission deadline</span><strong>1 February 2027, 23:59 AoE</strong></div>
-        <div><span>Submission site</span><strong>OpenReview link to be announced</strong></div>
+        <div><span>Submission site</span><strong><a href="#submit">OpenReview submission details</a></strong></div>
       </div>
-      <p>Accepted papers will be public on OpenReview and the workshop website and imported into iclr.cc. Because the workshop is non-archival, authors may submit accepted work elsewhere later.</p>
+      <p class="fine-print">1 February at 23:59 AoE is 2 February at 11:59 UTC.</p>
+      <p><strong>Prepare one anonymous PDF.</strong> Include the references, appendices and any supplementary material in the same file. Remove author names, affiliations and identifying links throughout. Cite your own work in the third person.</p>
+      <p><strong>List all authors in OpenReview.</strong> Make sure everyone has an <a href="https://openreview.net/">OpenReview profile</a> well before the deadline. Enter the presenting author’s exact profile ID in the submission form.</p>
+      <p><strong>Presenter information stays private.</strong> Only the authors and program chairs can see the presenter, attendance and funding responses. Attendance and funding answers do not affect decisions.</p>
+      <p>We will publish accepted titles, author lists and abstracts on OpenReview and import them into iclr.cc. We will make the final papers public on OpenReview and link to them from the workshop website.</p>
+
+      <h2>Mentorship and Financial Assistance</h2>
+      <p>Program committee mentors will offer feedback through 18 January 2027. To request feedback on a draft, <a href="mailto:m2c-workshop@googlegroups.com?subject=M2C%20mentorship">contact the organizers</a> early.</p>
+      <p>ICLR expects to open financial assistance applications in February. If you request funding in OpenReview, you must also apply separately through ICLR. Check the <a href="https://iclr.cc/Conferences/2027/FinancialAssistance">financial assistance and volunteering page</a> for updates.</p>
+      <aside class="notice" aria-label="ICLR statement on short papers">
+        <strong>ICLR statement on short papers</strong>
+        <p>Since 2025, ICLR has discontinued the separate “Tiny Papers” track, and is instead requiring each workshop to accept short (3–5 pages in ICLR format, exact page length to be determined by each workshop) paper submissions, with an eye towards inclusion; see <a href="https://iclr.cc/Conferences/2025/CallForTinyPapers" style="overflow-wrap:anywhere">https://iclr.cc/Conferences/2025/CallForTinyPapers</a> for a history of the ICLR tiny papers initiative. Authors of these papers will be earmarked for potential funding from ICLR, but need to submit a separate application for Financial Assistance that evaluates their eligibility. This application for Financial Assistance to attend ICLR 2027 will become available on <a href="https://iclr.cc/Conferences/2027/" style="overflow-wrap:anywhere">https://iclr.cc/Conferences/2027/</a> in February.</p>
+      </aside>
 
       <h2>Review Criteria</h2>
-      <p>Each submission will be assigned three reviewers. Reviewers will assess:</p>
-      <ul class="check-list"><li>Relevance to the workshop’s questions</li><li>Technical soundness</li><li>Clarity of presentation</li><li>Potential to advance discussion</li><li>For papers claiming a collective gain, comparison with the strongest member at matched compute or cost</li><li>Fit to full- or tiny-paper expectations</li></ul>
+      <p>We assign three reviewers to each paper. Their assessment covers the following criteria.</p>
+      <ul class="check-list"><li>Relevance to the workshop’s questions</li><li>Technical soundness</li><li>Clarity of presentation</li><li>Potential to advance discussion</li><li>For papers claiming a collective gain, comparison with the strongest member at matched compute or cost</li><li>Fit to the selected track’s criteria</li></ul>
 
       <h2>Presentation at the Workshop</h2>
-      <p>Every accepted paper will be presented as a poster. Five papers—including at least one tiny paper—will be selected for 10-minute oral presentations. Five additional tiny papers will be selected for two-minute lightning talks.</p>
+      <p>Every accepted paper will have a poster. We will select five papers, including at least one short paper, for 10-minute oral presentations. We will invite the authors of five other short papers to give two-minute lightning talks.</p>
+      <p>We expect presenters to attend in person. If exceptional circumstances prevent a registered author from traveling, <a href="mailto:m2c-workshop@googlegroups.com">contact us</a> to arrange poster display and a three-minute video. We can also accommodate a prerecorded oral presentation.</p>
 
       <h2>AI and LLM Use</h2>
+      <p>We follow the ICLR 2027 policies for <a href="https://iclr.cc/Conferences/2027/AIPolicyForAuthors">authors</a> and <a href="https://iclr.cc/Conferences/2027/AIPolicyForReviewers">reviewers</a>. The following rules apply to both tracks.</p>
       <div class="policy-box">
         <ul>
-          <li>Authors must disclose LLM use in the submission form and in a mandatory AI-disclosure section that does not count toward the page limit.</li>
+          <li>Disclose AI use in the OpenReview form and in a mandatory AI disclosure section in the paper. This section does not count toward the page limit.</li>
           <li>AI assistance is permitted, but submissions must be primarily human-authored and reflect original thought and analysis.</li>
-          <li>AI-generated papers are not accepted in either track. AI-generated tiny papers are not permitted.</li>
+          <li>AI-generated papers are ineligible in both tracks.</li>
           <li>AI systems may not be listed as authors or act as primary authors, reviewers, or meta-reviewers.</li>
           <li>Authors remain fully responsible for all submitted content.</li>
         </ul>
@@ -73,10 +96,11 @@
       <p>All deadlines are at 23:59 Anywhere on Earth (AoE).</p>
       <div class="timeline">
         <article><time>7 Dec 2026</time><div><h3>Call for papers released</h3><p>The workshop website and call go live.</p></div></article>
-        <article><time>4 Jan 2027</time><div><h3>Submission portal opens</h3><p>Submissions open on OpenReview.</p></div></article>
-        <article><time>1 Feb 2027</time><div><h3>Submission deadline</h3><p>Deadline for both full and tiny papers.</p></div></article>
+        <article><time>4 Jan 2027</time><div><h3>Planned submission opening</h3><p>Check this page for the OpenReview link.</p></div></article>
+        <article><time>18 Jan 2027</time><div><h3>Mentorship ends</h3><p>Contact the organizers in advance for feedback.</p></div></article>
+        <article><time>1 Feb 2027</time><div><h3>Submission deadline</h3><p>Deadline for both full and short papers.</p></div></article>
         <article><time>22 Feb 2027</time><div><h3>Author notification</h3><p>Decisions and oral invitations are released.</p></div></article>
-        <article><time>24 Feb 2027</time><div><h3>Accepted papers published</h3><p>Papers become public on OpenReview and iclr.cc.</p></div></article>
+        <article><time>24 Feb 2027</time><div><h3>Accepted papers listed</h3><p>Titles, authors and abstracts appear on OpenReview and iclr.cc.</p></div></article>
         <article><time>12 Mar 2027</time><div><h3>Camera-ready deadline</h3><p>Final papers are due.</p></div></article>
         <article><time>14 Apr 2027</time><div><h3>Final program</h3><p>The final schedule and poster materials are posted.</p></div></article>
         <article><time>29 or 30 Apr 2027</time><div><h3>Workshop</h3><p>In person at ICLR 2027 in San Francisco.</p></div></article>
