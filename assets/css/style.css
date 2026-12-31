@@ -1,5 +1,6 @@
 /* Workshop site — shared design system */
 :root {
+  --sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --ink: #101b2b;
   --ink-soft: #536174;
   --navy: #08111f;
@@ -20,7 +21,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
@@ -61,13 +62,13 @@ button { font: inherit; }
 .hero-content { padding-block: 56px; }
 .eyebrow { display: inline-flex; align-items: center; justify-content: center; gap: 9px; margin: 0 0 22px; color: var(--gold-pale); font-size: 12px; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
 .eyebrow span { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 5px rgba(228,181,91,.13); }
-.hero h1 { max-width: 1100px; margin: 0 auto; font-family: Georgia, "Times New Roman", serif; font-size: clamp(40px, 5vw, 58px); font-weight: 500; line-height: 1.05; letter-spacing: -.035em; }
+.hero h1 { text-wrap: balance; max-width: 1100px; margin: 0 auto; font-family: Georgia, "Times New Roman", serif; font-size: clamp(40px, 5vw, 58px); font-weight: 500; line-height: 1.05; letter-spacing: -.035em; }
 .hero h1 em { color: var(--blue-bright); font-weight: 500; }
 .page-hero h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(42px, 6vw, 70px); font-weight: 500; line-height: 1.05; letter-spacing: -.035em; }
 .page-hero > .container > p:last-child { max-width: 620px; margin: 15px auto 0; color: #bfcbda; font-size: 17px; }
 .title-rule { width: 72px; height: 3px; margin: 25px auto; background: linear-gradient(90deg, var(--blue-bright), var(--gold)); border-radius: 99px; }
 .title-rule.left { margin: 18px 0 0; }
-.hero-subtitle { max-width: 680px; margin: 15px auto 24px; color: #c4cfdd; font-size: 17px; }
+.hero-subtitle { display: block; max-width: 680px; margin: 15px auto 24px; color: #c4cfdd; font: 400 17px/1.6 var(--sans); letter-spacing: normal; }
 .topic-tags { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin-bottom: 34px; }
 .topic-tags span { padding: 7px 13px; color: #ced8e5; font-size: 12px; font-weight: 600; border: 1px solid rgba(255,255,255,.14); border-radius: 99px; background: rgba(255,255,255,.055); }
 .hero-meta { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px; }

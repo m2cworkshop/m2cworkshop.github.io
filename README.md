@@ -1,6 +1,6 @@
 # From Models to Collectives — ICLR 2027
 
-Website for **M2C: From Models to Collectives — Orchestration of LLMs and Agents**, an ICLR 2027 workshop on learning and evaluating how heterogeneous foundation models and agents collaborate as adaptive collectives.
+Website for **From Models to Collectives (M2C): Orchestration of LLMs and Agents**, an ICLR 2027 workshop on learning and evaluating how heterogeneous foundation models and agents collaborate as adaptive collectives.
 
 The site is a dependency-free collection of responsive HTML, CSS, and JavaScript pages designed for direct deployment with GitHub Pages.
 
